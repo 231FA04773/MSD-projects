@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Map Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MapExplorer</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Explore</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Discover Places Around the World</h1>
+    <p>Search for any location and explore the map.</p>
+    <form class="search-form" action="#" method="GET">
+      <input
+        type="search"
+        name="location"
+        placeholder="Search for a place or address"
+        aria-label="Search location"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <section class="map">
+    <div class="map-placeholder">
+      <p>Map will appear here</p>
+    </div>
+  </section>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #202124;
+  line-height: 1.5;
+}
+
+
+header {
+  border-bottom: 1px solid #e8eaed;
+  padding: 10px 0;
+}
+
+nav {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4285f4;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #5f6368;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #4285f4;
+}
+
+
+.hero {
+  text-align: center;
+  margin: 60px auto 40px;
+  max-width: 600px;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #5f6368;
+  margin-bottom: 30px;
+}
+
+
+.search-form {
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-form input[type="search"] {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #dfe1e5;
+  border-right: none;
+  border-radius: 24px 0 0 24px;
+  font-size: 1rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-form input[type="search"]:focus {
+  outline: none;
+  border-color: #4285f4;
+  box-shadow: 0 0 5px rgba(66, 133, 244, 0.6);
+}
+
+.search-form button {
+  padding: 12px 20px;
+  background-color: #4285f4;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0 24px 24px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-form button:hover {
+  background-color: #3367d6;
+}
+
+
+.map {
+  max-width: 900px;
+  height: 450px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 2px solid #e8eaed;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9aa0a6;
+  font-size: 1.25rem;
+  background-color: #f8f9fa;
+}
+
+
+footer {
+  text-align: center;
+  padding: 15px 0;
+  border-top: 1px solid #e8eaed;
+  color: #5f6368;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+
+
+  <footer>
+    <p>&copy; 2025 MapExplorer. All rights reserved.</p>
+  </footer>
+</body>
+</html>
